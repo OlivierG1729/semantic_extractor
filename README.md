@@ -161,8 +161,9 @@ Les tests vérifient la cohérence des modules :
 
 ## 👨‍💻 Auteur
 
-**Olivier G.**  
+**Olivier**  
 Data scientist
+
 Projet développé dans le cadre d’applications d’analyse linguistique et d’investigation sémantique.
 
 ---
