@@ -1,0 +1,19 @@
+# Ignorer l'environnement virtuel
+venv/
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# Fichiers d'environnement / IDE
+*.env
+.DS_Store
+.idea/
+.vscode/
+
+# Sorties de build
+build/
+dist/
+*.egg-info/
